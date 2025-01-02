@@ -46,3 +46,5 @@ The unit will respond with a unicast packet. For my local system, that packet co
     * Data: 10.0.0.41 (which is the IP of your controller, represented by bytes: 00 04 0a 00 00 29 - 0004 is the length, then each octet of the address)
 
 For decoding the Answers name pointers, see https://mislove.org/teaching/cs4700/spring11/handouts/project1-primer.pdf pages 4 and 5.
+
+Search terms: pentair intellicenter api documentation locate find search query broadcast controller device control panel
